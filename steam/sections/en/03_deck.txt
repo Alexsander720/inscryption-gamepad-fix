@@ -1,0 +1,10 @@
+[olist]
+[*] Switch to Desktop Mode: [b]Steam → Power → Switch to Desktop[/b].
+[*] Download [url=https://github.com/Alexsander720/inscryption-gamepad-fix/releases/latest]InscryptionGamepadFix_v1.0.zip[/url] and extract it, for example into Downloads.
+[*] Open a terminal in the extracted folder: [b]right click → Open Terminal Here[/b]. Run:
+
+[code]sh install_deck.sh[/code]
+[*] Wait for the installer to finish successfully, then return to Gaming Mode. If it reports an error, see Troubleshooting below.
+[*] Open Inscryption in your library and select the [b]controller icon → Controller Settings[/b]. Choose a gamepad layout and set the [b]right trackpad to act as a mouse[/b]. A layout that sends only keyboard and mouse input will not activate gamepad mode.
+[*] Launch the game and press a gamepad button. Check that the D-pad moves between menu items and A selects one.
+[/olist]

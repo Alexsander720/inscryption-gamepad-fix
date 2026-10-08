@@ -1,0 +1,7 @@
+[list]
+[*] The author's main playtesting was on [b]Steam Deck, native Linux version, build 8988081[/b]: several complete Kaycee's Mod runs.
+[*] Reported working: the main menu, pause menu, Kaycee's Mod menus, card selection and play, items, and interactions in the cabin, including the clock, totems and safe.
+[*] The individual story acts and finale have not been fully tested. Windows installation and launch were checked, but playtesting there has been limited.
+[*] Navigation uses objects' positions on screen. Selection can occasionally move to an unexpected object; try LB / RB or the trackpad.
+[*] Compatibility with other mods has not been verified. Mods that change the same files may prevent installation or affect controls.
+[/list]

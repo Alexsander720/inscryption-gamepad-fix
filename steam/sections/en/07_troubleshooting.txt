@@ -1,0 +1,33 @@
+[h2]The installer cannot find the game.[/h2]
+
+In Steam, open [b]Inscryption → Properties → Installed Files → Browse[/b] to locate the game folder. From a terminal in the extracted patch folder, specify that path:
+
+Steam Deck:
+
+[code]sh install_deck.sh --game "/path/to/Inscryption"[/code]
+
+Windows:
+
+[code]install.bat --game "C:\path\to\Inscryption"[/code]
+
+Replace the example with your actual path, keeping the quotes.
+
+[h2]The game files do not match the supported version.[/h2]
+
+Possible causes include a different game build, files changed by another mod, or a damaged installation. The installer stops before applying the patch. Check your version and mods first. If you use Steam's [b]Verify integrity of game files[/b], it restores modified game files and may remove other mods too. If your build differs from 8988081, wait for a compatible patch release.
+
+[h2]The patch is installed, but the buttons do nothing.[/h2]
+
+Check that Steam Input sends gamepad input. A keyboard-and-mouse layout will not activate these controls. On Steam Deck, also check that you are using the native Linux version. Press a gamepad button after using the trackpad.
+
+[h2]Installation stopped with a partial-installation error.[/h2]
+
+Close the game and use the removal commands below to restore the backed-up files. Keep the error message when reporting the problem on GitHub.
+
+[h2]The controls disappeared after an update or file verification.[/h2]
+
+Steam may have restored the original files. Run the installer again; it will check compatibility before applying the patch. If the game files no longer match, wait for a compatible patch release.
+
+[h2]Does the patch change saves or achievements?[/h2]
+
+The installer modifies game files and adds a navigation library. It does not edit saves or achievement data. This is not a guarantee against every possible in-game issue; keep a save backup.

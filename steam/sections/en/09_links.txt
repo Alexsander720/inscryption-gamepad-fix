@@ -1,0 +1,11 @@
+The patch enables the existing gamepad layout in seven asset files, modifies [b]Assembly-CSharp.dll[/b] and adds [b]InscryptionGamepadNav.dll[/b] for extra navigation.
+
+No original game files are distributed. The installer modifies your installed copy; its code and the navigation source are available on GitHub.
+
+[list]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix/releases/latest]Download the patch[/url]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix]Source code[/url]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix/issues]Report a problem[/url]
+[/list]
+
+[i]Unofficial community patch. Not affiliated with Daniel Mullins Games or Devolver Digital. Use at your own risk.[/i]

@@ -1,0 +1,17 @@
+[table]
+[tr][th]Button[/th][th]Action[/th][/tr]
+[tr][td][b]D-pad / left stick[/b][/td][td]Move between cards, board slots and menu items; move around the cabin where supported[/td][/tr]
+[tr][td][b]A[/b][/td][td]Confirm, select an object or play a card[/td][/tr]
+[tr][td][b]B[/b][/td][td]Cancel; go back in Kaycee's Mod menus[/td][/tr]
+[tr][td][b]X[/b][/td][td]Show information about the selected card's abilities; press again to cycle through its available icons[/td][/tr]
+[tr][td][b]RT / LT[/b][/td][td]End your turn and start the attack phase[/td][/tr]
+[tr][td][b]LB / RB[/b][/td][td]Cycle through selectable objects, including those the D-pad cannot reach[/td][/tr]
+[tr][td][b]Right stick[/b][/td][td]Look around; turn pages in the rulebook[/td][/tr]
+[tr][td][b]Start / Menu[/b][/td][td]Open the pause menu[/td][/tr]
+[/table]
+
+Button names follow the Xbox / Steam Deck layout. On PlayStation controllers, use the corresponding buttons in your Steam Input layout.
+
+[b]If the D-pad cannot reach an object:[/b] select it with LB / RB, then press A. This also helps when the D-pad is being used for movement.
+
+Using the trackpad as a mouse switches the game to mouse mode. Press a gamepad button to return to gamepad mode.

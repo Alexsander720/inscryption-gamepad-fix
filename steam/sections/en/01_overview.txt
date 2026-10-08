@@ -1,0 +1,5 @@
+Inscryption's PC build contains console-style gamepad controls, but they are disabled. This unofficial patch enables them and adds navigation for menus and objects that lack gamepad support.
+
+You can select and play cards, browse menus and end your turn with a gamepad. The trackpad still works as a mouse when you need it.
+
+[b]Download:[/b] [url=https://github.com/Alexsander720/inscryption-gamepad-fix/releases/latest]InscryptionGamepadFix_v1.0.zip[/url] from GitHub Releases. Use the release archive, rather than GitHub's Source code download.

@@ -1,0 +1,7 @@
+[olist]
+[*] Install [url=https://www.python.org/downloads/]Python 3[/url]. Enable the Python launcher or add Python to PATH so the installer can find it.
+[*] Download [url=https://github.com/Alexsander720/inscryption-gamepad-fix/releases/latest]InscryptionGamepadFix_v1.0.zip[/url], extract it and close the game.
+[*] Run [b]install.bat[/b] from the extracted folder and wait for the success message.
+[*] Connect your controller and use a gamepad layout in Steam Input. For PlayStation controllers, configure Steam Input to send gamepad input.
+[*] Launch the game and check the main menu controls. Windows playtesting has been limited; see Tested coverage and limitations.
+[/olist]

@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Що робить патч",
+    "file": "01_overview.txt"
+  },
+  {
+    "title": "Перед встановленням",
+    "file": "02_before.txt"
+  },
+  {
+    "title": "Встановлення на Steam Deck",
+    "file": "03_deck.txt"
+  },
+  {
+    "title": "Встановлення на Windows",
+    "file": "04_windows.txt"
+  },
+  {
+    "title": "Керування",
+    "file": "05_controls.txt"
+  },
+  {
+    "title": "Що перевірено та які є обмеження",
+    "file": "06_coverage.txt"
+  },
+  {
+    "title": "Розв'язання проблем",
+    "file": "07_troubleshooting.txt"
+  },
+  {
+    "title": "Видалення патча",
+    "file": "08_remove.txt"
+  },
+  {
+    "title": "Як працює патч і корисні посилання",
+    "file": "09_links.txt"
+  }
+]

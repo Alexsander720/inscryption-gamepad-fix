@@ -1,0 +1,6 @@
+[list]
+[*] Supported game version: [b]Steam build 8988081[/b]. The installer checks the game files against checksums for this build before applying the patch.
+[*] On Steam Deck, use the [b]native Linux version[/b]. These instructions do not cover running the Windows version through Proton.
+[*] Close Inscryption before installing or removing the patch.
+[*] Back up your saves, including [b]SaveFile.gwsave[/b]. The installer backs up modified game files, not your saves.
+[/list]

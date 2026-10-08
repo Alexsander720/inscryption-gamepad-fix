@@ -1,0 +1,38 @@
+[
+  {
+    "title": "What the patch does",
+    "file": "01_overview.txt"
+  },
+  {
+    "title": "Before you install",
+    "file": "02_before.txt"
+  },
+  {
+    "title": "Install on Steam Deck",
+    "file": "03_deck.txt"
+  },
+  {
+    "title": "Install on Windows",
+    "file": "04_windows.txt"
+  },
+  {
+    "title": "Controls",
+    "file": "05_controls.txt"
+  },
+  {
+    "title": "Tested coverage and limitations",
+    "file": "06_coverage.txt"
+  },
+  {
+    "title": "Troubleshooting",
+    "file": "07_troubleshooting.txt"
+  },
+  {
+    "title": "Remove the patch",
+    "file": "08_remove.txt"
+  },
+  {
+    "title": "How it works and useful links",
+    "file": "09_links.txt"
+  }
+]

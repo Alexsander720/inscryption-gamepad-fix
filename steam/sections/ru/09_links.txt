@@ -1,0 +1,11 @@
+Патч включает готовую раскладку геймпада в семи файлах ресурсов, изменяет [b]Assembly-CSharp.dll[/b] и добавляет [b]InscryptionGamepadNav.dll[/b] для дополнительной навигации.
+
+Оригинальные файлы игры не распространяются. Установщик изменяет вашу установленную копию; его код и исходники навигации доступны на GitHub.
+
+[list]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix/releases/latest]Скачать патч[/url]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix]Исходный код[/url]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix/issues]Сообщить о проблеме[/url]
+[/list]
+
+[i]Неофициальный патч сообщества. Не связан с Daniel Mullins Games и Devolver Digital. Используйте на свой риск.[/i]

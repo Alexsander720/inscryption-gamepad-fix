@@ -1,0 +1,13 @@
+Close Inscryption. From a terminal in the extracted patch folder, run the command for your platform:
+
+[b]Steam Deck:[/b]
+
+[code]sh install_deck.sh --restore[/code]
+
+[b]Windows:[/b]
+
+[code]install.bat --restore[/code]
+
+The installer restores files from backups named [b]*.gamepad_bak[/b] beside the modified game files and removes the navigation library. If you specified [b]--game[/b] when installing, include the same path when restoring. Use this method before updating the game; backups belong to the version you patched.
+
+Alternatively, use [b]Steam → Inscryption → Properties → Installed Files → Verify integrity of game files[/b] to restore Steam's current game files. This may also remove changes made by other mods.

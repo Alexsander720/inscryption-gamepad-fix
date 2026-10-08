@@ -1,9 +1,12 @@
-НАЗВАНИЕ / TITLE:
-Gamepad controls for Steam Deck and PC (no mouse needed)
+TITLE:
+Inscryption: gamepad controls on Steam Deck and PC
 
-ЯЗЫК / LANGUAGE (в форме Steam): english
+LANGUAGE: English (english)
 
-ОПИСАНИЕ / DESCRIPTION:
-Unofficial patch that switches on the console-style gamepad controls hidden in the PC build: D-pad navigation, A/B/X, trigger to end the turn. Made for Steam Deck. One-click installer, easy uninstall.
+DESCRIPTION:
+Enable Inscryption's built-in gamepad controls and add navigation for menus and objects. Installation, controls and troubleshooting for Steam Deck and Windows. Tested mainly in Kaycee's Mod on Steam Deck.
 
-КАТЕГОРИИ / CATEGORIES: Модификации или настройки (Mods or Tweaks), Основы игры (Game basics)
+CATEGORIES:
+Mods or Tweaks; Game Basics
+
+SECTION FILES: sections/en/index.json
