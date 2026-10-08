@@ -1,0 +1,9 @@
+НАЗВАНИЕ / TITLE:
+Gamepad controls for Steam Deck and PC (no mouse needed)
+
+ЯЗЫК / LANGUAGE (в форме Steam): english
+
+ОПИСАНИЕ / DESCRIPTION:
+Unofficial patch that switches on the console-style gamepad controls hidden in the PC build: D-pad navigation, A/B/X, trigger to end the turn. Made for Steam Deck. One-click installer, easy uninstall.
+
+КАТЕГОРИИ / CATEGORIES: Модификации или настройки (Mods or Tweaks), Основы игры (Game basics)

@@ -1,0 +1,91 @@
+[h1]Gamepad controls for Steam Deck and PC (no mouse needed)[/h1]
+
+The console versions of Inscryption have proper gamepad controls. The PC build contains that code too, but it is switched off, so on Steam Deck you end up steering a cursor with the trackpad for every single action.
+
+This patch turns the console controls on and adds navigation in the places the game never built it for. The trackpad keeps working as a mouse, so you can still use it whenever something is awkward.
+
+[h2]What has been tested[/h2]
+[list]
+[*] Steam Deck (the native Linux version of the game), Steam build 8988081.
+[*] Played mostly in Kaycee's Mod: several full runs, including Leshy's surrender at the end.
+[*] Other modes (the three main-game acts played separately, the finale) were not tested one by one. See the limitations below.
+[/list]
+
+[h2]Controls[/h2]
+[table noborder=0 equalcells=0]
+[tr][th]Button[/th][th]Action[/th][/tr]
+[tr][td][b]D-pad / left stick[/b][/td][td]Move between cards, slots and menu items[/td][/tr]
+[tr][td][b]A[/b][/td][td]Select / play a card / press[/td][/tr]
+[tr][td][b]B[/b][/td][td]Cancel; "back" in the Kaycee's Mod menus[/td][/tr]
+[tr][td][b]X[/b][/td][td]Ability info of the selected card (press again for the next ability, again to close the rulebook)[/td][/tr]
+[tr][td][b]RT (or LT)[/b][/td][td]End your turn, i.e. start the attack step[/td][/tr]
+[tr][td][b]LB / RB[/b][/td][td]Cycle through the available targets. Use it when the D-pad is busy (walking around, the game's own navigation) or the thing you need is not reachable with it, e.g. Leshy's olive branch when he surrenders[/td][/tr]
+[tr][td][b]Right stick[/b][/td][td]Camera; turn the rulebook pages[/td][/tr]
+[tr][td][b]Start[/b][/td][td]Pause / menu[/td][/tr]
+[/table]
+
+Touch the trackpad and the game switches to mouse mode. Press any gamepad button to switch back.
+
+[h2]Install on Steam Deck[/h2]
+[olist]
+[*] Switch to Desktop Mode (Steam button → Power → Switch to Desktop).
+[*] Download the archive InscryptionGamepadFix_v1.0.zip from the Releases page and extract it (for example into Downloads).
+[*] Close Inscryption. Open a terminal in the extracted folder (right click → Open Terminal Here) and run: sh install_deck.sh
+[*] The installer checks your game version first and tells you what it did. Then return to Game Mode.
+[*] Open Inscryption's page → the gamepad icon (Controller Settings) → choose the template with gamepad on the sticks and the right trackpad as mouse (file name controller_neptune_gamepad+mouse). Layouts that emulate keyboard and mouse will not work: the game never sees a gamepad.
+[/olist]
+
+[h2]Install on PC (Windows)[/h2]
+[olist]
+[*] Python 3 is required (python.org).
+[*] Close the game, extract the archive and run install.bat.
+[*] Use a normal gamepad (Xbox / PlayStation through Steam Input both work).
+[/olist]
+
+[h2]Uninstall[/h2]
+[list]
+[*] Run the installer again with --restore (Deck: sh install_deck.sh --restore, PC: install.bat --restore).
+[*] Or use Steam: Properties → Installed Files → Verify integrity of game files. Backups of everything touched are kept next to the originals as *.gamepad_bak.
+[/list]
+
+[h2]What works[/h2]
+[list]
+[*] Main menu, pause menu and the whole of Kaycee's Mod menus.
+[*] The table: hand, board, card choice, items.
+[*] Walking around the cabin (look with the right stick, LB/RB cycles through objects), the clock, totems, the safe.
+[*] Leshy's olive branch when he surrenders (LB/RB to select it, then A).
+[/list]
+
+[h2]What does not work / is awkward[/h2]
+[list]
+[*] This is an add-on on top of the game, not a rework: it guesses the neighbouring target from its position on screen. The cursor sometimes stops at an odd place; use LB/RB or the trackpad in those spots.
+[*] Not tested separately: the individual acts of the main game, the finale, PC with a gamepad (it installs and runs, but has been played very little).
+[*] A game update or "Verify integrity of game files" removes the patch; just run the installer again. If the game has been updated, the installer says so and changes nothing: the patch is built for Steam build 8988081.
+[*] Saves and achievements are not touched, but it is wise to back up SaveFile.gwsave before you install anything.
+[/list]
+
+[h2]How it works (short)[/h2]
+The game's assets contain a ready console gamepad layout and the component that switches into gamepad mode; both are disabled. The installer enables them (a few bytes in 7 game files) and adds a small library, InscryptionGamepadNav.dll, which the game then calls every frame to handle screens that have no gamepad navigation of their own.
+
+No game files are distributed: the installer edits your own copy, after checking checksums of the originals. Everything is open source.
+
+[h2]FAQ[/h2]
+[b]Is it safe for my save and achievements?[/b]
+Yes, the patch touches only the game's code and input settings. The installer makes backups; saves are never modified.
+
+[b]Will Steam overwrite it?[/b]
+Steam restores the original files on an update or integrity check. Run the installer again after that.
+
+[b]It says my game version does not match.[/b]
+The patch only supports build 8988081. If Steam updated the game, wait for a new patch version on the GitHub page.
+
+[b]Can I use it with other mods?[/b]
+Probably, as long as they do not modify the same files. If the installer refuses because files differ, another mod changed them.
+
+[h2]Links[/h2]
+[list]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix/releases/latest]Download (GitHub Releases)[/url]
+[*] [url=https://github.com/Alexsander720/inscryption-gamepad-fix]Source code and issues[/url]
+[/list]
+
+[i]Unofficial community patch. Not affiliated with Daniel Mullins Games or Devolver Digital. Use at your own risk.[/i]

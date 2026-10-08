@@ -1,0 +1,6 @@
+installer/payload/*/AsmPatcher
+installer/payload/*/AsmPatcher.exe
+*.zip
+bin/
+obj/
+__pycache__/
